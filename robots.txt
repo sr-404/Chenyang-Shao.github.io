@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://Chenyang-Shao.github.io/sitemap.xml
+Sitemap: https://sr-404.github.io/Chenyang-Shao.github.io/sitemap.xml
