@@ -30,4 +30,22 @@ I am an undergraduate at Huazhong University of Science and Technology (HUST), w
 
 I am currently working with Prof. Lijun Zhu on a force-interactive quadruped guide robot. The project uses joint torque feedback to estimate a person's guidance forces and a depth camera to help the robot navigate around obstacles. I have also worked on multi-floor quadruped inspection, humanoid locomotion, and tabletop manipulation with imitation learning.
 
-See my [projects]({{ '/projects/' | relative_url }}) and [CV]({{ '/cv/' | relative_url }}) for more about my work and education.
+See my [projects]({{ '/projects/' | relative_url }}) and [CV]({{ '/cv/' | relative_url }}) for more about my work demos and education.
+
+<link rel="stylesheet" href="{{ '/assets/css/home-carousel.css' | relative_url }}">
+<div id="home-carousel" class="home-carousel" role="region" aria-label="Selected robotics project images">
+  <div class="home-carousel-frame">
+    <img src="{{ '/assets/main/guide.png' | relative_url }}" alt="Quadruped guide robot project">
+    <img src="{{ '/assets/main/vla.png' | relative_url }}" alt="Robot manipulation project" hidden>
+    <img src="{{ '/assets/main/UAV.jpg' | relative_url }}" alt="Reconnaissance and rescue UAV project" hidden>
+    <img src="{{ '/assets/main/UAV2.jpg' | relative_url }}" alt="Second view of the reconnaissance and rescue UAV project" hidden>
+    <img src="{{ '/assets/main/leisaac.png' | relative_url }}" alt="LeIsaac robotics simulation" hidden>
+  </div>
+  <div class="home-carousel-controls" hidden>
+    <button type="button" data-step="-1" aria-label="Previous slide" title="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" data-toggle aria-label="Pause slideshow" title="Pause slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+    <button type="button" data-step="1" aria-label="Next slide" title="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+    <span class="home-carousel-position" aria-live="off">1 / 5</span>
+  </div>
+</div>
+<script src="{{ '/assets/js/home-carousel.js' | relative_url }}" defer></script>
