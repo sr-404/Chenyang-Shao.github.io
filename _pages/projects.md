@@ -10,6 +10,18 @@ horizontal: false
 ---
 
 <style>
+  .projects a[href="{{ '/projects/multi-floor-inspection/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/img/qr_cover.jpeg' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/multi-floor-inspection/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/multi-floor-inspection/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+
   .projects a[href="{{ '/projects/quadruped-guide-robot/' | relative_url }}"] > .card {
     background-color: #222;
     background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/main/guide.png' | relative_url }}");
