@@ -40,12 +40,13 @@ See my [projects]({{ '/projects/' | relative_url }}) and [CV]({{ '/cv/' | relati
     <img src="{{ '/assets/main/UAV.jpg' | relative_url }}" alt="Reconnaissance and rescue UAV project" hidden>
     <img src="{{ '/assets/main/UAV2.jpg' | relative_url }}" alt="Second view of the reconnaissance and rescue UAV project" hidden>
     <img src="{{ '/assets/main/leisaac.png' | relative_url }}" alt="LeIsaac robotics simulation" hidden>
+    <img src="{{ '/assets/main/qr.png' | relative_url }}" alt="QR robotics project" hidden>
   </div>
   <div class="home-carousel-controls" hidden>
     <button type="button" data-step="-1" aria-label="Previous slide" title="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
     <button type="button" data-toggle aria-label="Pause slideshow" title="Pause slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
     <button type="button" data-step="1" aria-label="Next slide" title="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
-    <span class="home-carousel-position" aria-live="off">1 / 5</span>
+    <span class="home-carousel-position" aria-live="off">1 / 6</span>
   </div>
 </div>
 <script src="{{ '/assets/js/home-carousel.js' | relative_url }}" defer></script>
