@@ -9,6 +9,20 @@ display_categories: [research, engineering]
 horizontal: false
 ---
 
+<style>
+  .projects a[href="{{ '/projects/apple-pick-and-place/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/main/vla.png' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/apple-pick-and-place/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/apple-pick-and-place/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+</style>
+
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
