@@ -16,7 +16,7 @@ function showSlide(step) {
 
 function setPlaying(playing) {
   window.clearInterval(timer);
-  timer = playing ? window.setInterval(() => showSlide(1), 5000) : undefined;
+  timer = playing ? window.setInterval(() => showSlide(1), 2000) : undefined;
   const label = playing ? "Pause slideshow" : "Play slideshow";
   toggle.setAttribute("aria-label", label);
   toggle.title = label;
