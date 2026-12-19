@@ -10,6 +10,54 @@ horizontal: false
 ---
 
 <style>
+  .projects a[href="{{ '/projects/uav-search-and-rescue/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/main/UAV.jpg' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/uav-search-and-rescue/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/uav-search-and-rescue/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+
+  .projects a[href="{{ '/projects/smart-car-control/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/img/smartcar.jpeg' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/smart-car-control/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/smart-car-control/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+
+  .projects a[href="{{ '/projects/unitree-g1-locomotion/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/img/h.jpeg' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/unitree-g1-locomotion/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/unitree-g1-locomotion/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+
+  .projects a[href="{{ '/projects/warehouse-robot-simulation/' | relative_url }}"] > .card {
+    background-color: #222;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/img/cks.jpeg' | relative_url }}");
+    background-position: center;
+    background-size: cover;
+  }
+
+  .projects a[href="{{ '/projects/warehouse-robot-simulation/' | relative_url }}"] > .card .card-title,
+  .projects a[href="{{ '/projects/warehouse-robot-simulation/' | relative_url }}"] > .card .card-text {
+    color: #fff;
+  }
+
   .projects a[href="{{ '/projects/multi-floor-inspection/' | relative_url }}"] > .card {
     background-color: #222;
     background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/img/qr_cover.jpeg' | relative_url }}");
