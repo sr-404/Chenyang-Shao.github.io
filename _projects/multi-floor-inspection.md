@@ -20,3 +20,18 @@ I led development of a quadruped system for multi-floor hazard-source inspection
   referrerpolicy="strict-origin-when-cross-origin"
   allowfullscreen
 ></iframe>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1rem;">
+  <figure style="margin: 0;">
+    <video class="img-fluid rounded" style="display: block; width: 100%;" controls playsinline preload="metadata" aria-labelledby="elevator-caption">
+      <source src="{{ '/assets/video/elevator.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption id="elevator-caption">robot enter the elevator</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <video class="img-fluid rounded" style="display: block; width: 100%;" controls playsinline preload="metadata" aria-labelledby="stair-caption">
+      <source src="{{ '/assets/video/stair.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption id="stair-caption">robot go upstair</figcaption>
+  </figure>
+</div>
