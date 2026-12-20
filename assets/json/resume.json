@@ -44,8 +44,7 @@
     },
     {
       "title": "National Third Prize, UAV Reconnaissance and Rescue",
-      "awarder": "National Student Aircraft Design Competition",
-      "date": "2025-07"
+      "awarder": "National Student Aircraft Design Competition"
     },
     {
       "title": "Provincial Third Prize",
@@ -82,6 +81,7 @@
     {
       "name": "Unitree G1 Bipedal Locomotion",
       "description": "Independent lab practice, spring 2026.",
+      "date": "2026-04",
       "highlights": [
         "I trained Unitree G1 walking policies using Isaac Lab and RSL-RL, evaluated them in Isaac Sim, and transferred the controller to MuJoCo for simulation-to-simulation testing."
       ]

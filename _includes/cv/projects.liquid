@@ -1,0 +1,61 @@
+{% comment %}
+  Site override of al_folio_cv's project renderer. Keep the precision in the
+  source dates so short projects can be distinguished by month.
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    <li class="list-group-item">
+      {% assign start_date = entry.start_date | default: entry.startDate | strip %}
+      {% assign end_date = entry.end_date | default: entry.endDate | strip | default: 'Present' %}
+      {% assign point_date = entry.date | default: entry.releaseDate | strip %}
+
+      {% capture entry_body %}
+        {% if entry.url %}
+          <h6 class="title font-weight-bold">
+            <a href="{{ entry.url }}" target="_blank">{{ entry.name }}</a>
+          </h6>
+        {% else %}
+          <h6 class="title font-weight-bold">{{ entry.name }}</h6>
+        {% endif %}
+
+        {% if entry.summary %}
+          <p>{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+        {% endif %}
+
+        {% if entry.highlights %}
+          <ul class="items">
+            {% for item in entry.highlights %}
+              <li>
+                <span class="item">{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      {% endcapture %}
+
+      {% if start_date != '' or point_date != '' %}
+        <div class="row">
+          <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
+            <span class="badge font-weight-bold danger-color-dark align-middle" style="min-width: 75px; white-space: normal">
+              {% if start_date == '' %}
+                <span style="white-space: nowrap">{{ point_date | escape }}</span>
+              {% else %}
+                <span style="white-space: nowrap">
+                  {{- start_date | escape -}}
+                  {%- if start_date != end_date %} –{% endif -%}
+                </span>
+                {% if start_date != end_date %}
+                  <span style="white-space: nowrap">{{ end_date | escape }}</span>
+                {% endif %}
+              {% endif %}
+            </span>
+          </div>
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">{{ entry_body }}</div>
+        </div>
+      {% else %}
+        {{ entry_body }}
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
