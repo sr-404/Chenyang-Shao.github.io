@@ -6,10 +6,21 @@ description: Research and engineering projects in robot learning, control, and p
 nav: true
 nav_order: 3
 display_categories: [research, engineering]
+category_labels:
+  research: research&lab projects
+  engineering: competition&course projects
 horizontal: false
 ---
 
 <style>
+  .projects h2.category {
+    color: #595959;
+  }
+
+  html[data-theme="dark"] .projects h2.category {
+    color: #b5b5b5;
+  }
+
   .projects a[href="{{ '/projects/uav-search-and-rescue/' | relative_url }}"] > .card {
     background-color: #222;
     background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.45)), url("{{ '/assets/main/UAV.jpg' | relative_url }}");
@@ -101,7 +112,7 @@ horizontal: false
   <!-- Display categorized projects -->
   {% for category in page.display_categories %}
   <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
+    <h2 class="category">{{ page.category_labels[category] | default: category | escape }}</h2>
   </a>
   {% assign categorized_projects = site.projects | where: "category", category %}
   {% assign sorted_projects = categorized_projects | sort: "importance" %}
