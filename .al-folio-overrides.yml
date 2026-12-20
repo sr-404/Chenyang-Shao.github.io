@@ -6,5 +6,5 @@ overrides:
     gem_version: 1.0.2
     upstream_path: templates/cv/projects.liquid
     upstream_sha256: fc028a39f2a71705e7b2d98aabf773fbc8738b82fd800170340c4fdf3a73ace7
-    local_sha256: 42d3261c9dd3e97d4a45354d10aa10fcb69ea4e92200e2fa794b850acea01691
+    local_sha256: d30dd8cf9cbb1fb2e3d381318995d0234f1e725dc5329c25e5a810256d4d0014
     acknowledged_at: "2026-12-20"
